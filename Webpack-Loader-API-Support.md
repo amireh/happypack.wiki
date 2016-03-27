@@ -10,9 +10,9 @@ Compatible loader features:
 - [x] synchronous return style for yielding code
 - [ ] pitch loaders
 - [x] `this.cacheable` (no op, we're always caching)
-- [?] ~~`this.exec`~~ (can't support this)
+- [ ] ~~`this.exec`~~ (can't support this)
 - [x] `this.resolve`
-- [?] ~~`this.resolveSync`~~ (can't do this synchronously)
+- [ ] ~~`this.resolveSync`~~ (can't do this synchronously)
 
 Loader context:
 
