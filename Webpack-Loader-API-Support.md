@@ -24,8 +24,8 @@ Loader context:
 - [ ] `this.data` (pitch)
 - [x] `this.loaders`
 - [x] `this.loaderIndex`
-- [ ] `this.values`
-- [ ] `this.inputValues`
+- [x] `this.values`
+- [x] `this.inputValues`
 - [ ] `this.debug`
 - [ ] `this.minimize`
 - [ ] `this.sourceMap`
