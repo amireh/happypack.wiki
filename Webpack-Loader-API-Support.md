@@ -10,16 +10,16 @@ Compatible loader features:
 - [x] synchronous return style for yielding code
 - [ ] pitch loaders
 - [x] `this.cacheable` (no op, we're always caching)
-- [ ] `this.exec` (??)
+- [?] ~~`this.exec`~~ (can't support this)
 - [x] `this.resolve`
-- [ ] `this.resolveSync`
+- [?] ~~`this.resolveSync`~~ (can't do this synchronously)
 
 Loader context:
 
 - [x] `this.context`
 - [x] `this.query`
 - [x] `this.resourcePath`
-- [ ] `this.resourceQuery`
+- [x] `this.resourceQuery`
 - [x] `this.options` (somewhat working, we don't serialize the plugins though or anything with cyclic dependencies)
 - [ ] `this.data` (pitch)
 - [x] `this.loaders`
