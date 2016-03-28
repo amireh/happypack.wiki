@@ -8,7 +8,7 @@ Compatible loader features:
 - [x] `this.callback` style for yielding code + map
 - [x] async `this.callback` style for yielding code + map
 - [x] synchronous return style for yielding code
-- [ ] pitch loaders
+- [x] pitch loaders (see #15)
 - [x] `this.cacheable` (no op, we're always caching)
 - [ ] ~~`this.exec`~~ (can't support this)
 - [x] `this.resolve`
@@ -21,7 +21,7 @@ Loader context:
 - [x] `this.resourcePath`
 - [x] `this.resourceQuery`
 - [x] `this.options` (somewhat working, we don't serialize the plugins though or anything with cyclic dependencies)
-- [ ] `this.data` (pitch)
+- [x] `this.data` (pitch)
 - [x] `this.loaders`
 - [x] `this.loaderIndex`
 - [x] `this.values`
