@@ -1,17 +1,18 @@
 Compatible loader features:
 
-- [x] `this.emitWarning`
-- [x] `this.emitError`
-- [x] `this.addDependency`
-- [x] `this.addContextDependency`
-- [x] `this.clearDependencies`
-- [x] `this.callback` style for yielding code + map
+- [x] `this.emitWarning(String)`
+- [x] `this.emitError(String)`
+- [x] `this.emitFile(String, String, Object)`
+- [x] `this.addDependency(String)`
+- [x] `this.addContextDependency(String)`
+- [x] `this.clearDependencies()`
+- [x] `this.callback(err: String, code: String, map: Object)` style for yielding code + map
 - [x] async `this.callback` style for yielding code + map
 - [x] synchronous return style for yielding code
-- [x] pitch loaders (see #15)
-- [x] `this.cacheable` (no op, we're always caching)
+- [x] pitch loaders (`module.exports.pitch`) (see #15)
+- [x] `this.cacheable()` (no op, we're always caching)
 - [ ] ~~`this.exec`~~ (can't support this)
-- [x] `this.resolve`
+- [x] `this.resolve(module: String) -> String`
 - [ ] ~~`this.resolveSync`~~ (can't do this synchronously)
 
 Loader context:
