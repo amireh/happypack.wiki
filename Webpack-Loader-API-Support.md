@@ -14,6 +14,7 @@ Compatible loader features:
 - [ ] ~~`this.exec`~~ (can't support this)
 - [x] `this.resolve(module: String) -> String`
 - [ ] ~~`this.resolveSync`~~ (can't do this synchronously)
+- [ ] `this.loadModule`
 
 Loader context:
 
@@ -34,6 +35,8 @@ Loader context:
 - [ ] `this.webpack`
 - [ ] ~~`this._compilation`~~
 - [ ] ~~`this._compiler`~~
+- [ ] `this._module`
+
 
 Striked out stuff won't be done.
 
