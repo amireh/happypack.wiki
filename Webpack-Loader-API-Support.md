@@ -30,9 +30,9 @@ Loader context:
 - [x] `this.inputValues`
 - [ ] `this.debug`
 - [ ] `this.minimize`
-- [ ] `this.sourceMap`
+- [x] `this.sourceMap`
 - [ ] `this.target`
-- [ ] `this.webpack`
+- [x] `this.webpack`
 - [ ] ~~`this._compilation`~~
 - [ ] ~~`this._compiler`~~
 - [ ] `this._module`
