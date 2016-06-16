@@ -1,0 +1,12 @@
+Loader | Status | Notes
+------ | ------ | -----
+[babel-loader](https://github.com/babel/babel-loader) | Full |
+[sass-loader](https://github.com/jtangelder/sass-loader) | Full |
+[style-loader](https://github.com/webpack/style-loader) | Full |
+[css-loader](https://github.com/webpack/css-loader) | Full |
+[ExtractTextPlugin](https://github.com/webpack/extract-text-webpack-plugin) | Works | You must invoke `extract()` on happyloader, NOT your style loaders!
+[tslint-loader](https://github.com/wbuchwalter/tslint-loader) | Partial | If you're using cache, warnings are not re-emitted on subsequent runs.
+[transform-loader](https://github.com/webpack/transform-loader) | Full |
+[awesome-typescript-loader](https://github.com/s-panferov/awesome-typescript-loader) | Not supported (yet) |
+[ts-loader](https://github.com/TypeStrong/ts-loader) | Not supported (yet) |
+[json-loader](https://github.com/webpack/json-loader) | Unknown | The loader applies fine, but some people reported issues with the compiled data itself. See https://github.com/erikras/react-redux-universal-hot-example/pull/1090#issuecomment-208949994
