@@ -31,7 +31,7 @@ Loader context:
 - [ ] `this.debug`
 - [ ] `this.minimize`
 - [x] `this.sourceMap`
-- [ ] `this.target`
+- [x] `this.target`
 - [x] `this.webpack`
 - [ ] ~~`this._compilation`~~
 - [ ] ~~`this._compiler`~~
