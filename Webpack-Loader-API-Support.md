@@ -14,7 +14,7 @@ Compatible loader features:
 - [ ] ~~`this.exec`~~ (can't support this)
 - [x] `this.resolve(module: String) -> String`
 - [ ] ~~`this.resolveSync`~~ (can't do this synchronously)
-- [ ] `this.loadModule`
+- [x] `this.loadModule` (since 2.2.0)
 
 Loader context:
 
