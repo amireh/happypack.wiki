@@ -10,3 +10,4 @@ Loader | Status | Notes
 [awesome-typescript-loader](https://github.com/s-panferov/awesome-typescript-loader) | Not supported (yet) |
 [ts-loader](https://github.com/TypeStrong/ts-loader) | Not supported (yet) |
 [json-loader](https://github.com/webpack/json-loader) | Unknown | The loader applies fine, but some people reported issues with the compiled data itself. See https://github.com/erikras/react-redux-universal-hot-example/pull/1090#issuecomment-208949994
+[postcss-loader](https://github.com/postcss/postcss-loader) | Partial | - Breaks under certain situations where you pass plugins in the `postcss` configuration variable. See https://github.com/amireh/happypack/issues/84
