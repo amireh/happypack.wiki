@@ -11,3 +11,4 @@ Loader | Status | Notes
 [ts-loader](https://github.com/TypeStrong/ts-loader) | Not supported (yet) |
 [json-loader](https://github.com/webpack/json-loader) | Unknown | The loader applies fine, but some people reported issues with the compiled data itself. See https://github.com/erikras/react-redux-universal-hot-example/pull/1090#issuecomment-208949994
 [postcss-loader](https://github.com/postcss/postcss-loader) | Partial | - Breaks under certain situations where you pass plugins in the `postcss` configuration variable. See https://github.com/amireh/happypack/issues/84
+[eslint-loader](https://github.com/MoOx/eslint-loader) | Partial | - Only works either without caching, or before the file is cached if caching is turned on. This is because happypack doesn't replay warnings/errors on files when read from cache. See https://github.com/amireh/happypack/issues/85 for progress on this issue.
