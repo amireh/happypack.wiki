@@ -1,9 +1,10 @@
-Loader | Status | Notes
------- | ------ | -----
+Loader | Status | Notes | Since
+------ | ------ | ----- | -----
 [babel-loader](https://github.com/babel/babel-loader) | Full |
 [sass-loader](https://github.com/jtangelder/sass-loader) | Full |
 [style-loader](https://github.com/webpack/style-loader) | Full |
 [css-loader](https://github.com/webpack/css-loader) | Full |
+[cache-loader](https://github.com/webpack-contrib/cache-loader) | Full | | 4.0.0-beta.5
 [ExtractTextPlugin](https://github.com/webpack/extract-text-webpack-plugin) | Works | You must invoke `extract()` on happyloader, NOT your style loaders!
 [tslint-loader](https://github.com/wbuchwalter/tslint-loader) | Partial | If you're using cache, warnings are not re-emitted on subsequent runs.
 [transform-loader](https://github.com/webpack/transform-loader) | Full |
