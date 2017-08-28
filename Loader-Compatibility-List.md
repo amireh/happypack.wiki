@@ -6,7 +6,7 @@ Loader | Status | Notes | Since
 [css-loader](https://github.com/webpack/css-loader) | Full |
 [cache-loader](https://github.com/webpack-contrib/cache-loader) | Full | | 4.0.0-beta.5
 [ExtractTextPlugin](https://github.com/webpack/extract-text-webpack-plugin) | Works | You must invoke `extract()` on happyloader, NOT your style loaders!
-[tslint-loader](https://github.com/wbuchwalter/tslint-loader) | Partial | If you're using cache, warnings are not re-emitted on subsequent runs.
+[tslint-loader](https://github.com/wbuchwalter/tslint-loader) | Partial |
 [transform-loader](https://github.com/webpack/transform-loader) | Full |
 [awesome-typescript-loader](https://github.com/s-panferov/awesome-typescript-loader) | Not supported (yet) |
 [ts-loader](https://github.com/TypeStrong/ts-loader) | Works | As of [ts-loader@2.1.0](https://github.com/TypeStrong/ts-loader/blob/master/CHANGELOG.md#v210)
