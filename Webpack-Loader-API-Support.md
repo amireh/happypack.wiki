@@ -40,9 +40,9 @@ Loader context:
 
 Striked out stuff won't be done.
 
-### Automated dump
+### Automated dump [webpack1]
 
-You can generate this list by running `./scripts/loader-support-status/index.js`.
+You can generate this list by running `NODE_PATH=upstream/webpack1/node_modules ./scripts/loader-support-status/index.js`.
 
 ```
 Supported properties:
@@ -61,19 +61,21 @@ Supported properties:
 12. "emitWarning" of type "function"
 13. "exec" of type "function"
 14. "fs" of type "object"
-15. "loaderIndex" of type "number"
-16. "loaders" of type "object"
-17. "options" of type "object"
-18. "query" of type "string"
-19. "request" of type "string"
-20. "resolve" of type "function"
-21. "resolveSync" of type "function"
-22. "resource" of type "string"
-23. "resourcePath" of type "string"
-24. "resourceQuery" of type "object"
-25. "sourceMap" of type "boolean"
-26. "version" of type "number"
-27. "webpack" of type "boolean"
+15. "loadModule" of type "function"
+16. "loaderIndex" of type "number"
+17. "loaders" of type "object"
+18. "options" of type "object"
+19. "query" of type "string"
+20. "request" of type "string"
+21. "resolve" of type "function"
+22. "resolveSync" of type "function"
+23. "resource" of type "string"
+24. "resourcePath" of type "string"
+25. "resourceQuery" of type "object"
+26. "sourceMap" of type "boolean"
+27. "target" of type "string"
+28. "version" of type "number"
+29. "webpack" of type "boolean"
 
 Missing properties:
 -----------------------------------------------------------------------
@@ -81,11 +83,136 @@ Missing properties:
 2. "_module" of type "object"
 3. "debug" of type "boolean"
 4. "inputValue" of type "undefined"
-5. "loadModule" of type "function"
-6. "target" of type "string"
-7. "value" of type "object"
+5. "value" of type "object"
 
 Property type mismatch:
 -----------------------------------------------------------------------
 1. "data" is of type "undefined" in webpack, but "object" in happypack.
+
+Extraneous properties (possibly deprecated?):
+-----------------------------------------------------------------------
+1. "_contextDependencies" is of type "undefined" in webpack, but "undefined" in happypack.
+2. "_dependencies" is of type "undefined" in webpack, but "undefined" in happypack.
+3. "_remoteLoaderId" is of type "undefined" in webpack, but "string" in happypack.
+4. "getContextDependencies" is of type "undefined" in webpack, but "function" in happypack.
+5. "getDependencies" is of type "undefined" in webpack, but "function" in happypack.
+6. "inputValues" is of type "undefined" in webpack, but "object" in happypack.
+7. "minimize" is of type "undefined" in webpack, but "undefined" in happypack.
+8. "result" is of type "undefined" in webpack, but "object" in happypack.
+```
+
+### Automated dump [webpack2]
+
+You can generate this list by running `NODE_PATH=upstream/webpack2/node_modules ./scripts/loader-support-status/index.js`.
+
+```
+Supported properties:
+-----------------------------------------------------------------------
+1. "_compiler" of type "object"
+2. "addContextDependency" of type "function"
+3. "addDependency" of type "function"
+4. "async" of type "function"
+5. "cacheable" of type "function"
+6. "callback" of type "function"
+7. "clearDependencies" of type "function"
+8. "context" of type "string"
+9. "data" of type "object"
+10. "dependency" of type "function"
+11. "emitError" of type "function"
+12. "emitFile" of type "function"
+13. "emitWarning" of type "function"
+14. "exec" of type "function"
+15. "fs" of type "object"
+16. "getContextDependencies" of type "function"
+17. "getDependencies" of type "function"
+18. "loadModule" of type "function"
+19. "loaderIndex" of type "number"
+20. "loaders" of type "object"
+21. "options" of type "object"
+22. "query" of type "string"
+23. "request" of type "string"
+24. "resolve" of type "function"
+25. "resolveSync" of type "function"
+26. "resource" of type "string"
+27. "resourcePath" of type "string"
+28. "resourceQuery" of type "string"
+29. "sourceMap" of type "boolean"
+30. "target" of type "string"
+31. "version" of type "number"
+32. "webpack" of type "boolean"
+
+Missing properties:
+-----------------------------------------------------------------------
+1. "_compilation" of type "object"
+2. "_module" of type "object"
+3. "currentRequest" of type "string"
+4. "previousRequest" of type "string"
+5. "remainingRequest" of type "string"
+
+Extraneous properties (possibly deprecated?):
+-----------------------------------------------------------------------
+1. "_contextDependencies" is of type "undefined" in webpack, but "object" in happypack.
+2. "_dependencies" is of type "undefined" in webpack, but "object" in happypack.
+3. "_remoteLoaderId" is of type "undefined" in webpack, but "string" in happypack.
+4. "inputValues" is of type "undefined" in webpack, but "object" in happypack.
+5. "minimize" is of type "undefined" in webpack, but "undefined" in happypack.
+6. "result" is of type "undefined" in webpack, but "object" in happypack.
+```
+
+### Automated dump [webpack3]
+
+You can generate this list by running `NODE_PATH=upstream/webpack3/node_modules ./scripts/loader-support-status/index.js`.
+
+```
+Supported properties:
+-----------------------------------------------------------------------
+1. "_compiler" of type "object"
+2. "addContextDependency" of type "function"
+3. "addDependency" of type "function"
+4. "async" of type "function"
+5. "cacheable" of type "function"
+6. "callback" of type "function"
+7. "clearDependencies" of type "function"
+8. "context" of type "string"
+9. "data" of type "object"
+10. "dependency" of type "function"
+11. "emitError" of type "function"
+12. "emitFile" of type "function"
+13. "emitWarning" of type "function"
+14. "exec" of type "function"
+15. "fs" of type "object"
+16. "getContextDependencies" of type "function"
+17. "getDependencies" of type "function"
+18. "loadModule" of type "function"
+19. "loaderIndex" of type "number"
+20. "loaders" of type "object"
+21. "options" of type "object"
+22. "query" of type "string"
+23. "request" of type "string"
+24. "resolve" of type "function"
+25. "resolveSync" of type "function"
+26. "resource" of type "string"
+27. "resourcePath" of type "string"
+28. "resourceQuery" of type "string"
+29. "sourceMap" of type "boolean"
+30. "target" of type "string"
+31. "version" of type "number"
+32. "webpack" of type "boolean"
+
+Missing properties:
+-----------------------------------------------------------------------
+1. "_compilation" of type "object"
+2. "_module" of type "object"
+3. "currentRequest" of type "string"
+4. "previousRequest" of type "string"
+5. "remainingRequest" of type "string"
+
+Extraneous properties (possibly deprecated?):
+-----------------------------------------------------------------------
+1. "_contextDependencies" is of type "undefined" in webpack, but "object" in happypack.
+2. "_dependencies" is of type "undefined" in webpack, but "object" in happypack.
+3. "_remoteLoaderId" is of type "undefined" in webpack, but "string" in happypack.
+4. "inputValues" is of type "undefined" in webpack, but "object" in happypack.
+5. "minimize" is of type "undefined" in webpack, but "undefined" in happypack.
+6. "result" is of type "undefined" in webpack, but "object" in happypack.
 ```
